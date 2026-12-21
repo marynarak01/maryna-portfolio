@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,600;1,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/global.css?v=20261221up">
 <style>
   .eyebrow {
     font-family: var(--font-mono);
@@ -78,9 +78,6 @@
     padding-top: 12px;
   }
 
-  .home-hero {
-    padding-bottom: 88px;
-  }
 
   #work {
     padding: 88px 0;
@@ -251,7 +248,11 @@
 
   }
 </style>
-<script src="js/include.js" defer></script>
+<script src="js/include.js?v=20261221up" defer></script>
+<script type="module">
+  import { startHeroBackground } from './js/hero-background.js';
+  startHeroBackground(document.getElementById('hero-bg'));
+</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -269,6 +270,7 @@
 
 <main>
   <section class="hero home-hero" data-reveal>
+    <canvas id="hero-bg" aria-hidden="true"></canvas>
     <div class="wrap">
       <h1>Maryna Rak</h1>
       <p style="margin-top: 14px; font-size: clamp(22px, 2vw, 30px); font-weight: 500; line-height: 1.2;">Senior product designer</p>
@@ -287,7 +289,9 @@
       <div class="grid" style="margin-top: 28px;">
         <article class="card">
           <div class="hero-preview">
-            <img src="images/project-pagecraft-1.png" alt="Pagecraft AI product page generator interface with generated page preview">
+            <a href="project-pagecraft.html" aria-label="View the Pagecraft case study">
+              <img src="images/project-pagecraft-1.png" alt="Pagecraft AI product page generator interface with generated page preview">
+            </a>
           </div>
           <h3>AI product page generator</h3>
           <p>Paste a product URL and it drafts a product page. Built in Lovable with Claude.</p>
@@ -296,7 +300,9 @@
 
         <article class="card">
           <div class="hero-preview">
-            <img src="images/pagecraft-images/pagecraft-cover-1a.png" alt="PageCraft Images product gallery review and export screen">
+            <a href="project-pagecraft-images.html" aria-label="View the PageCraft Images case study">
+              <img src="images/pagecraft-images/pagecraft-cover-1a.png" alt="PageCraft Images product gallery review and export screen">
+            </a>
           </div>
           <h3>AI product image generator</h3>
           <p>An AI image workflow that helps small sellers turn existing product photos into a complete, export-ready gallery.</p>
@@ -305,16 +311,20 @@
 
         <article class="card">
           <div class="hero-preview">
-            <img src="images/project-design-system-1.png" alt="Ink design system documentation with color and type tokens and component examples">
+            <a href="project-design-system.html" aria-label="View the Ink design system case study">
+              <img src="images/project-design-system-1.png" alt="Ink design system documentation with color and type tokens and component examples">
+            </a>
           </div>
           <h3>Design system</h3>
           <p>Color and type tokens, components and usage guidelines, with a documentation site.</p>
           <a href="project-design-system.html" class="viewlink" style="display: inline-flex; align-items: center; min-height: 44px; margin-top: 4px;"><span class="u">Read case study</span> <span class="arr">→</span></a>
         </article>
 
-        <article class="card">
+<article class="card">
           <div class="hero-preview">
-            <img src="images/project-help-center-1.png" alt="Support contact flow interface with AI answer and help widget">
+            <a href="project-help-center.html" aria-label="View the support contact flow case study">
+              <img src="images/project-help-center-1.png" alt="Support contact flow interface with AI answer and help widget">
+            </a>
           </div>
           <h3>Support contact flow</h3>
           <p>A guided flow that helps players solve an issue before they open a ticket. It reduced tickets routed to one topic by up to 24%, on a platform with 2M+ players a year.</p>

@@ -113,6 +113,20 @@ nav, header.hero, main { position: relative; z-index: 1; }
   max-width:   62ch;
 }
 
+.hero-preview a,
+.ds-row .ds-media a {
+  display: block;
+  cursor: pointer;
+}
+.hero-preview a img,
+.ds-row .ds-media a img {
+  transition: transform var(--motion-base) var(--ease), box-shadow var(--motion-base) var(--ease);
+}
+.hero-preview a:hover img,
+.ds-row .ds-media a:hover img {
+  box-shadow: 0 16px 36px -18px rgba(20, 20, 30, 0.28);
+}
+
 /* One image, one text — alternating. Equal media widths everywhere. */
 .ds-row {
   display:               grid;

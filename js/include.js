@@ -74,4 +74,22 @@
 
   loadPartial('partials/footer.html');
 
+  var upButton = document.createElement('button');
+  upButton.type = 'button';
+  upButton.className = 'back-to-top';
+  upButton.setAttribute('aria-label', 'Back to top');
+  upButton.setAttribute('title', 'Back to top');
+  upButton.innerHTML = '<span aria-hidden="true">↑</span>';
+  document.body.appendChild(upButton);
+
+  var updateUpButton = function () {
+    upButton.classList.toggle('visible', window.scrollY > 420);
+  };
+
+  upButton.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  window.addEventListener('scroll', updateUpButton, { passive: true });
+  updateUpButton();
+
 })();

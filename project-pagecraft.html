@@ -10,9 +10,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,600;1,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/global.css?v=20261220f">
+<link rel="stylesheet" href="css/global.css?v=20261221up">
 <link rel="stylesheet" href="css/pagecraft.css?v=20261220f">
-<script src="js/include.js" defer></script>
+<script src="js/include.js?v=20261221up" defer></script>
 </head>
 <body>
 
@@ -24,7 +24,12 @@
     <h1>Paste a URL. Get a <span class="i">conversion-ready page.</span></h1>
     <nav class="case-page-index" aria-label="In this case study">
       <p>In this case study</p>
-      <ul><li><a href="#problem">The problem</a></li><li><a href="#how-it-works">How it works</a></li><li><a href="#system">The system</a></li><li><a href="#built">What was done</a></li><li><a href="#angle">The angle</a></li><li><a href="#roadmap">Roadmap</a></li></ul>
+      <ul>
+        <li><a href="#problem">The problem</a></li>
+        <li><a href="#how-it-works">How it works</a></li>
+        <li><a href="#system">How it's done</a></li>
+        <li><a href="#roadmap">Roadmap</a></li>
+      </ul>
     </nav>
     <p class="lead">An AI product was  designed and built end to end: drop in a product URL, and Pagecraft reads the product, decides the angle, and generates a full product page. Of course you can use it for landing or any type of pages. </p>
     <p>Built in Lovable with Claude. Couple of custom design-thinking skills was created.</p>
@@ -83,50 +88,8 @@
       <img src="images/project-pagecraft-2.png" alt="The Pagecraft input — a single URL field — and the generated page output">
       <figcaption>One input, a complete generated page</figcaption>
     </figure>
-  </div>
-</section>
-
-<section class="block" id="system" data-reveal>
-  <div class="wrap narrow">
-    <span class="label kicker" style="display:block">Designing the system behind it</span>
-    <h2>How it works.</h2>
-    <p class="body muted">The interface is deliberately minimal — the hard part happened in the layer most people never see: the skills  that decide how the AI reads a product and structures a page. </p>
-  </div>
-  <div class="wrap">
-    <div class="cols">
-      <div class="col"><span class="label">Layer 01</span><h4>The interface</h4><p>One URL field and a clear result. Everything kept out of the way so the product does the talking.</p></div>
-      <div class="col"><span class="label">Layer 02</span><h4>The skills</h4><p>Custom design-thinking skills that encode how to position a product and structure a page that converts.</p></div>
-      <div class="col"><span class="label">Layer 03</span><h4>The generation</h4><p>Claude + Lovable turning that logic into a real, editable page — reliably, in one pass.</p></div>
-    </div>
-    <figure>
-      <img src="images/project-pagecraft-4.png" alt="Behind the scenes — the skill and prompt structure that drives generation">
-      <figcaption>The design lives in the skills, not just the screen</figcaption>
-    </figure>
-  </div>
-</section>
-
-
-<section class="block" id="built" data-reveal>
-  <div class="wrap narrow">
-    <span class="label kicker" style="display:block">Built and  designed</span>
-    <h2>What was done.</h2>
-    
-  </div>
-  <div class="wrap">
-    <div class="build">
-      <div class="buildcard"><span class="label">Designed</span><h4>Product & experience</h4><p>The concept, the flow, the interface, and the positioning logic behind the output.</p></div>
-      <div class="buildcard"><span class="label">Built</span><h4>The working product</h4><p>Assembled in Lovable with Claude and my custom skills — shipped as a live MVP.</p></div>
-    </div>
-    <figure>
-      <img src="images/project-pagecraft-5.png" alt="The live Pagecraft product running in the browser">
-      <figcaption>The live product, running</figcaption>
-    </figure>
-  </div>
-</section>
-<section class="block" id="angle" data-reveal>
-  <div class="wrap narrow">
-    <span class="label kicker" style="display:block">From raw URL to page</span>
-    <h2>What "decides the angle" actually means.</h2>
+    <section class="block" id="angle" data-reveal>
+  <div class="wrap narrow">    
     <p class="body muted">The difference between a template filler and Pagecraft is what happens between input and output. It interprets the product, decides the marketing and content angle, and proposes a layout and copy.</p>
   </div>
   <div class="wrap">
@@ -143,6 +106,32 @@
     </div>
   </div>
 </section>
+  </div>
+</section>
+
+<section class="block" id="system" data-reveal>
+  <div class="wrap narrow">
+    <span class="label kicker" style="display:block">Designing the system behind it</span>
+    <h2>How it's done</h2>
+    <p class="body muted">The interface is deliberately minimal — the hard part happened in the layer most people never see: the skills  that decide how the AI reads a product and structures a page. </p>
+  </div>
+  <div class="wrap"> 
+     <div class="build">
+      <div class="buildcard"><span class="label">Designed</span><h4>Product & experience</h4><p>The concept, the flow, the interface, and the positioning logic behind the output.</p></div>
+      <div class="buildcard"><span class="label">Built</span><h4>The working product</h4><p>Assembled in Lovable with Claude and my custom skills — shipped as a live MVP.</p></div>
+    </div>   
+    <figure>
+      <img src="images/project-pagecraft-4.png" alt="Behind the scenes — the skill and prompt structure that drives generation">
+      <figcaption>The design lives in the skills, not just the screen</figcaption>
+    </figure>
+   
+    <figure>
+      <img src="images/project-pagecraft-5.png" alt="The live Pagecraft product running in the browser">
+      <figcaption>The live product, running</figcaption>
+    </figure>
+  </div>
+</section>
+
 
 <section class="block" id="roadmap" data-reveal>
   <div class="wrap narrow">
