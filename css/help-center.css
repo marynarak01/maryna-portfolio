@@ -1,6 +1,47 @@
 /* Support Contact Flow (Help Center) — overrides
    Uses the global --accent; no custom accent color. */
 
+.page-index {
+  position: static;
+  z-index: auto;
+  height: auto;
+  display: block;
+  margin-top: 22px;
+  border: 0;
+  background: transparent;
+  backdrop-filter: none;
+}
+.page-index-title {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 0;
+  color: var(--foreground);
+}
+.page-index ul {
+  list-style: disc;
+  list-style-position: inside;
+  display: grid;
+  gap: 7px;
+}
+.page-index li {
+  color: var(--foreground);
+  font-size: 15px;
+  line-height: 1.4;
+}
+.page-index a {
+  color: var(--foreground);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: color var(--motion-fast) var(--ease);
+}
+.page-index a:hover {
+  color: var(--accent);
+}
+.block[id] { scroll-margin-top: 88px; }
+
 .cs-hero .ph {
   display:        flex;
   align-items:    center;

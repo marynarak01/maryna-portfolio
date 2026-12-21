@@ -8,8 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,600;1,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/global.css">
-<link rel="stylesheet" href="css/design-system.css">
+<link rel="stylesheet" href="css/global.css?v=20261220f">
+<link rel="stylesheet" href="css/design-system.css?v=20261220f">
 <script src="js/include.js" defer></script>
 </head>
 <body>
@@ -20,6 +20,7 @@
   <div class="wrap">
     <span class="label">Design System</span>
     <h1>Ink. <span class="i">Design System</span></h1>
+    <nav class="case-page-index" aria-label="In this case study"><p>In this case study</p><ul><li><a href="#goals">Goals</a></li><li><a href="#foundations">Foundations</a></li><li><a href="#components">Components</a></li><li><a href="#accessibility">Accessibility</a></li><li><a href="#system-core">The system</a></li></ul></nav>
     <p class="lead">A system of foundations, components, and usage guidelines — built to prevent duplicated work, speed up the job, and keep accessibility consistent across every component.</p>
 
     <div class="btn-my-wrap">
@@ -41,7 +42,7 @@
 <main class="wrap">
 
   <!-- GOALS -->
-  <section class="ds-goals">
+  <section class="ds-goals" id="goals">
     <h2>Goals.</h2>
     <ul>
       <li>Prevent designers from duplicating or rebuilding the same components.</li>
@@ -53,7 +54,7 @@
   </section>
 
   <!-- FOUNDATIONS -->
-  <section class="ds-sec" data-reveal>
+  <section class="ds-sec" id="foundations" data-reveal>
     <h2 class="ds-title">Foundations.</h2>
     <p class="ds-intro">The foundations keep the product visually consistent and let designers work from one shared source instead of rebuilding the same things.</p>
 
@@ -99,7 +100,7 @@
   </section>
 
   <!-- COMPONENTS -->
-  <section class="ds-sec" data-reveal>
+  <section class="ds-sec" id="components" data-reveal>
     <h2 class="ds-title">Components.</h2>
     <p class="ds-intro">Each component is built with defined sizes, states, and accessibility, so it stays consistent everywhere it's used. For each one, the anatomy and usage are documented.</p>
 
@@ -146,7 +147,7 @@
   </section>
 
   <!-- ACCESSIBILITY -->
-  <section class="ds-sec" data-reveal>
+  <section class="ds-sec" id="accessibility" data-reveal>
     <h2 class="ds-title">Accessibility.</h2>
 
     <div class="ds-row">
@@ -163,7 +164,7 @@
   </section>
 
   <!-- MOTION EXPERIMENT (not part of the DS) -->
-  <section class="ds-burst">
+  <section class="ds-burst" id="system-core">
     <div class="b-inner">
       <span class="label">The system</span>
       <h2>Everything radiates <span class="i">from the core.</span></h2>

@@ -8,8 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,600;1,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/global.css">
-<link rel="stylesheet" href="css/farview.css">
+<link rel="stylesheet" href="css/global.css?v=20261220f">
+<link rel="stylesheet" href="css/farview.css?v=20261220f">
 <script src="js/include.js" defer></script>
 <script src="js/farview.js" defer></script>
 </head>
@@ -21,6 +21,7 @@
   <div class="wrap">
     <span class="label">FarView · AI Travel App</span>
     <h1>Your trip, planned <span class="i">around your taste.</span></h1>
+    <nav class="case-page-index" aria-label="In this case study"><p>In this case study</p><ul><li><a href="#problem">The problem</a></li><li><a href="#flow">The flow</a></li><li><a href="#research">Research insights</a></li><li><a href="#business-model">Business model</a></li></ul></nav>
     <p class="lead">FarView plans the tedious part of a trip. You set where you start and end, pick what you like and what you don't, and it proposes a best route of stops that fit your preferences.</p>
     <br />
     <div class="btn-my-wrap">
@@ -43,7 +44,7 @@
 </header>
 
 <!-- THE PROBLEM -->
-<section class="block" data-reveal>
+<section class="block" id="problem" data-reveal>
   <div class="wrap narrow">
     <span class="label kicker" style="display:block">The problem</span>
     <h2>Planning the  of a trip is the tiring part.</h2>
@@ -53,7 +54,7 @@
 
 <!-- PHASE 1 — PLAN -->
 <!-- THE FLOW — one continuous walkthrough, grouped phones + text -->
-<section class="block" data-reveal>
+<section class="block" id="flow" data-reveal>
   <div class="wrap narrow">
     <span class="label kicker" style="display:block; color:var(--accent)">The flow</span>
     <h2>From where you are to a trip you enjoy.</h2>
@@ -126,7 +127,7 @@
 </section>
 
 <!-- THREE INSIGHTS (uses .problems/.prob component with blue labels) -->
-<section class="block" data-reveal>
+<section class="block" id="research" data-reveal>
   <div class="wrap narrow">
     <span class="label kicker" style="display:block">Three things the research settled</span>
     <h2>What the interviews decided.</h2>
@@ -155,7 +156,7 @@
 
 <!-- BUSINESS MODEL — dark section with icons -->
 <div class="wrap">
-  <section class="fv-dark" data-reveal>
+  <section class="fv-dark" id="business-model" data-reveal>
     <span class="label">The business model</span>
     <h2>The paywall was a trust decision first.</h2>
     <p class="lead-dark">People reject a sales pitch on contact — so a hard paywall is the most sales-y opening the app could have, and it kills trust instantly. That constraint is what pointed to freemium.</p>

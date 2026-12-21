@@ -9,7 +9,7 @@
   function loadPartial(url, callback) {
     var placeholder = document.querySelector('[data-include="' + url + '"]');
     if (!placeholder) return;
-    fetch(url)
+    fetch(url + '?v=' + Date.now(), { cache: 'no-store' })
       .then(function (r) {
         if (!r.ok) throw new Error('Could not load ' + url);
         return r.text();
@@ -28,8 +28,46 @@
     var btn  = container.querySelector('.menu-btn');
     var menu = container.querySelector('#mobileMenu');
     if (btn && menu) {
+      var menuScrollPosition = 0;
+      var setMenuOpen = function (open) {
+        var menuPageWidth = 0;
+
+        if (open) {
+          menuScrollPosition = window.scrollY;
+          menuPageWidth = document.documentElement.clientWidth;
+        }
+
+        menu.classList.toggle('open', open);
+        document.body.classList.toggle('mobile-menu-open', open);
+
+        if (open) {
+          document.body.style.position = 'fixed';
+          document.body.style.top = '-' + menuScrollPosition + 'px';
+          document.body.style.width = menuPageWidth + 'px';
+        } else {
+          document.body.style.position = '';
+          document.body.style.top = '';
+          document.body.style.width = '';
+          window.scrollTo(0, menuScrollPosition);
+        }
+
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      };
+
+      btn.setAttribute('aria-expanded', 'false');
+      btn.setAttribute('aria-controls', 'mobileMenu');
       btn.addEventListener('click', function () {
-        menu.classList.toggle('open');
+        setMenuOpen(!menu.classList.contains('open'));
+      });
+
+      menu.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          setMenuOpen(false);
+        });
+      });
+
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') setMenuOpen(false);
       });
     }
   });

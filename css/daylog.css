@@ -103,7 +103,7 @@
 .next-item .b { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); flex: none; transform: translateY(-2px); }
 
 @media (max-width: 860px) { .personas { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 760px) {
+@media (max-width: 820px) {
   .cards, .spine { grid-template-columns: 1fr; }
   .frames { grid-template-columns: 1fr 1fr; }
   .compare { grid-template-columns: 1fr; max-width: 340px; margin-inline: auto; }

@@ -101,7 +101,7 @@ nav {
   transition: color var(--motion-fast) var(--ease);
 }
 .back:hover { color: var(--foreground); }
-body.is-project .back { display: inline; }
+body.is-project .back { display: none; }
 
 .nav-links { display: flex; gap: 32px; align-items: center; }
 .nav-links a {
@@ -128,11 +128,23 @@ body.is-project .back { display: inline; }
   cursor:     pointer;
   color:      var(--foreground);
 }
+nav { position: sticky; }
+
 .mobile-menu {
   display:        none;
+  position:       absolute;
+  top:            100%;
+  left:           0;
+  right:          0;
+  max-height:     calc(100vh - 64px);
+  overflow-y:     auto;
+  z-index:        49;
   flex-direction: column;
+  padding:        40px 0;
   border-top:     1px solid var(--border);
+  border-bottom:  1px solid var(--border);
   background:     var(--background);
+  box-shadow:     0 14px 28px rgba(20, 20, 30, 0.12);
 }
 .mobile-menu.open { display: flex; }
 .mobile-menu a {
@@ -423,6 +435,43 @@ figcaption {
   border-radius: 999px;
   font-size:     15px;
 }
+
+.case-page-index {
+  position: static;
+  z-index: auto;
+  height: auto;
+  display: block;
+  margin-top: 22px;
+  border: 0;
+  background: transparent;
+  backdrop-filter: none;
+}
+.case-page-index p {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--foreground);
+}
+.case-page-index ul {
+  list-style: disc;
+  list-style-position: inside;
+  display: grid;
+  gap: 7px;
+}
+.case-page-index li {
+  color: var(--foreground);
+  font-size: 15px;
+  line-height: 1.4;
+}
+.case-page-index a {
+  color: var(--foreground);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.case-page-index a:hover { color: var(--accent); }
+.case-page-index [id] { scroll-margin-top: 88px; }
 
 /* ============================================================
    RESPONSIVE
