@@ -45,10 +45,28 @@
 .syncrow .side li { font-size: 14px; color: var(--muted-foreground); padding-left: 16px; position: relative; line-height: 1.5; }
 .syncrow .side li::before { content: "–"; position: absolute; left: 0; color: var(--accent); }
 .syncrow .arrow { font-size: 24px; color: var(--muted-foreground); }
-.roots-tall-preview {
-  max-width: 430px;
-  margin-left: auto;
-  margin-right: auto;
+.roots-final-images {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+  max-width: 100%;
+  margin: 40px auto 0;
+}
+.roots-final-images figure {
+  min-width: 0;
+  margin: 0;
+}
+.roots-final-images img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+.roots-final-images figcaption {
+  margin-top: 12px;
+  text-align: center;
+  color: var(--muted-foreground);
+  font-size: 13px;
 }
 
 @media (max-width: 820px) {
@@ -56,4 +74,5 @@
   .mod { border-right: none; }
   .syncrow { grid-template-columns: 1fr; }
   .syncrow .arrow { transform: rotate(90deg); justify-self: center; }
+  .roots-final-images { grid-template-columns: 1fr; }
 }
